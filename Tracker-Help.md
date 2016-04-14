@@ -1,6 +1,8 @@
 
 This is a demo app built using my codeigniter project template. A working demo is available for viewing on my website at http://www.csavino.com/demos. Click the CodeIgniter box and don't forget to login with username/password of admin@admin.com/password.
 
+This install is just like any other codeigniter project install except I added a step to seed the new db with schema and test data (provided by your uploading a mysqldump sql file I attached in the resources folder).
+
 ***Installation***
 
 1. Copy the files from this package into a new directory on your web server.
